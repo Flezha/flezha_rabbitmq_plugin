@@ -9,7 +9,7 @@ confirm mode and confirms, retries or parks a delivery-guaranteed output. Both a
 `amqp` client and reconnect after the broker goes away.
 
 [Flezha](https://github.com/flezha/flezha) runs many lightweight, composable workers called relays
-in one distributed and durable runtime.
+in a distributed and durable runtime.
 
 The contracts (options, acknowledgement, message ids, routing, confirms, health, telemetry) are
 the core's page `docs/public/plugins/rabbitmq.md`; this README covers the repository.
